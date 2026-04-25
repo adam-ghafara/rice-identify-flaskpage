@@ -1,0 +1,273 @@
+.identify-page {
+    background: #f0f0f0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .identify-page .div {
+    background-color: #d9d9d9;
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+  }
+  
+  .identify-page .overlap {
+    position: absolute;
+    width: 1207px;
+    height: 898px;
+    top: 182px;
+    left: 361px;
+  }
+  
+  .identify-page .rectangle {
+    position: absolute;
+    width: 1207px;
+    height: 897px;
+    top: 1px;
+    left: 0;
+    background-color: #ffffff;
+    border-radius: 30px 30px 0px 0px;
+  }
+  
+  .identify-page .group {
+    position: absolute;
+    width: 428px;
+    height: 58px;
+    top: 758px;
+    left: 386px;
+  }
+  
+  .identify-page .overlap-group {
+    position: relative;
+    width: 426px;
+    height: 58px;
+    background-color: #d9d9d9;
+    border-radius: 8px;
+  }
+  
+  .identify-page .text-wrapper {
+    position: absolute;
+    top: 9px;
+    left: 30px;
+    font-family: "Lexend Peta-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 32px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .identify-page .overlap-wrapper {
+    position: absolute;
+    width: 416px;
+    height: 452px;
+    top: 198px;
+    left: 391px;
+    background-color: #5a5a5a;
+  }
+  
+  .identify-page .overlap-2 {
+    position: relative;
+    width: 396px;
+    height: 396px;
+    top: 10px;
+    left: 9px;
+  }
+  
+  .identify-page .rectangle-2 {
+    position: absolute;
+    width: 394px;
+    height: 30px;
+    top: 2px;
+    left: 2px;
+    background-color: #eeeeee;
+  }
+  
+  .identify-page .image {
+    position: absolute;
+    width: 396px;
+    height: 396px;
+    top: 0;
+    left: 0;
+  }
+  
+  .identify-page .overlap-group-wrapper {
+    position: absolute;
+    width: 197px;
+    height: 36px;
+    top: 665px;
+    left: 501px;
+  }
+  
+  .identify-page .overlap-3 {
+    position: relative;
+    width: 195px;
+    height: 36px;
+    background-color: #d9d9d9;
+    border-radius: 10px;
+  }
+  
+  .identify-page .text-wrapper-2 {
+    position: absolute;
+    top: 3px;
+    left: 46px;
+    font-family: "Kanit-Regular", Helvetica;
+    font-weight: 400;
+    color: #000000;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .identify-page .text-wrapper-3 {
+    position: absolute;
+    top: 0;
+    left: 76px;
+    font-family: "Kanit-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 64px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .identify-page .text-wrapper-4 {
+    position: absolute;
+    top: 69px;
+    left: 76px;
+    font-family: "Kanit-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .identify-page .p {
+    position: absolute;
+    top: 153px;
+    left: 276px;
+    font-family: "Kanit-Regular", Helvetica;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 24px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  
+  .identify-page .overlap-4 {
+    position: absolute;
+    width: 1920px;
+    height: 88px;
+    top: 0;
+    left: 0;
+    background-color: #ffffff;
+  }
+  
+  .identify-page .text-wrapper-5 {
+    position: absolute;
+    top: 18px;
+    left: 222px;
+    font-family: "Lexend Peta-SemiBold", Helvetica;
+    font-weight: 600;
+    color: #22548b;
+    font-size: 40px;
+    letter-spacing: 0;
+    line-height: normal;
+  }
+  /* Inject original CSS here */
+  
+  /* New and modified styles */
+  body {
+    font-family: "Kanit-Regular", Helvetica, Arial, sans-serif;
+    background-color: #d9d9d9;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .identify-page {
+    display: flex;
+    justify-content: center;
+    padding-left: 182px;
+    padding-right: 182px;
+    height: max-content;
+    padding-top: 90px;
+  }
+  
+  .identification-section {
+    background: linear-gradient(90deg, #32a4c0 0%, #5f50fc 100%);
+    border-radius: 30px 30px 0 0;
+    padding: 76px;
+    width: 1207px;
+    height: max-content;
+    margin-top: 5ch;
+    box-sizing: border-box;
+  }
+  
+  .main-title {
+    color: #ffffff;
+    font-size: 64px;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  
+  .subtitle {
+    color: #ffffff;
+    font-size: 36px;
+    margin-bottom: 48px;
+  }
+  
+  .instruction {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 21px;
+    text-align: center;
+  }
+
+  .h-caption-label {
+      color: #ffffff;
+      font-size: 36px;
+      font-weight: 600;
+      font-family: Arial, Helvetica, sans-serif;
+      text-align: justify;
+  }
+  .p-caption-text {
+      color: #ffffff;
+      font-size: 24px;
+      margin-bottom: 10px;
+      text-align: justify;
+  }
+  
+  @media (max-width: 1200px) {
+    .identification-section {
+      width: 90%;
+      padding: 50px;
+    }
+  
+    .main-title {
+      font-size: 48px;
+    }
+  
+    .subtitle {
+      font-size: 28px;
+    }
+  
+    .instruction {
+      font-size: 20px;
+    }
+  
+    .image-preview {
+      width: 100%;
+      max-width: 416px;
+      height: auto;
+      aspect-ratio: 1 / 1;
+    }
+  
+    .identify-button {
+      width: 100%;
+      max-width: 426px;
+    }
+  }
+  

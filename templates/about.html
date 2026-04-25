@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>(Prototipe) Tentang Web</title>
+    <!-- <link rel="stylesheet" href="../static/assets/globals.css">
+    <link rel="stylesheet" href="../static/assets/style.css"> -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='/css/globals.css')}}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='/css/style.css')}}" />
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Flowbite Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="bg-white text-dark fixed top-0 left-0 w-full z-10">
+      <div class="container mx-auto flex justify-between items-center">
+        <a id="index-button" href="/" class="text-2xl font-bold"><img src="{{ url_for('static', filename='/assets/images/Indograin-Logo.png') }}" style="width: 17%;" alt=""></a>
+          <nav>
+            <ul class="flex space-x-4">
+              <li><a id="identify-bar" href="/identify" class="hover:text-gray-300">Identifikasi</a></li>
+              <li><a id="about-bar" href="/about" class="hover:text-gray-300">Tentang</a></li>
+            </ul>
+          </nav>
+      </div>
+  </header>
+    <!-- About Page -->
+    <main class="about-page">
+    <section class="about-section" style="padding-top: 5ch;">
+        <div class="container mx-auto py-5 pl-24 pr-24">
+            <h2 class="main-title">Tentang</h2>
+            <p class="p-caption-text">Web Prototipe ini adalah pengembangan awal (Prototipe) dari aplikasi Identifikasi Beras berbasis AI yang akan dirancang. Aplikasi ini bertujuan untuk membantu masyarakat serta instansi dalam mengidentifikasi jenis serta kualitas beras yang dimiliki. Baik beras domestik atau berbagai beras impor.</p>
+            <h3 class="p-caption-text">Web ini hanya merupakan prototipe dan tidak berkaitan erat dengan berbagai industri pangan besar dan hanya digunakan sebagai penelitian.</h3>
+            <h3 class="h-caption-label">Komponen Web:</h3>
+            <ul class="p-caption-text">
+              <li>AI: Dibuatkan menggunakan PyTorch yang dikembangkan menggunakan algoritma Vision Transformer (ViT).</li>
+                <li>Web: Dibuatkan menggunakan html dasar, dan dijalankan menggunakan Python Flask.</li>
+            </ul>
+            <h3 class="p-caption-text">Dibuat oleh:</h3>
+            <ul class="p-caption-text">
+              <li>Adam Ghafara</li>
+            </ul>
+        </div>
+        <!-- Image on the right side -->
+        <div class="flex items-center justify-center w-full h-100">
+          <!-- <img src="../static/assets/images/about-page-hero.png" style="width: 45ch;" alt="About Image" class="w-96 h-100 object-cover rounded-lg"> -->
+          <img src="{{ url_for('static', filename='assets/images/about-page-hero.png') }}" style="width: 45ch;" alt="About Image" class="w-96 h-100 object-cover rounded-lg">
+        </div>
+    </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-white shadow dark:bg-gray-800">
+      <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+        <span class="text-sm text-gray-500 sm:text-center dark:text-gray-400">© Adam Ghafara
+      </span>
+      <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-gray-500 dark:text-gray-400 sm:mt-0">
+          <li>
+              <a id="about-footer" href="/about" class="hover:underline me-4 md:me-6">Tentang</a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+  <!-- Script -->
+  <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
+</html>

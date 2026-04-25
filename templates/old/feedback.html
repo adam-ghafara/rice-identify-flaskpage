@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>(Prototipe) Feedback</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='/css/globals.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='/css/style.css') }}">
+    <!-- Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <!-- Flowbite Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-white text-dark fixed top-0 left-0 w-full z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <a id="index-button" href="/" class="text-2xl font-bold"><img src="{{ url_for('static', filename='/assets/images/Indograin-Logo.png') }}" style="width: 17%;" alt=""></a>
+            <nav>
+                <ul class="flex space-x-4">
+                    <li><a id="identify-bar" href="/identify" class="hover:text-gray-300">Identifikasi</a></li>
+                    <li><a id="about-bar" href="/about" class="hover:text-gray-300">Tentang</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Feedback Page -->
+    <main class="feedback-page">
+        <section class="feedback-section">
+            <div class="container-fluid mx-auto py-5">
+                <h2 class="main-title">Feedback</h2>
+                <p class="p-caption-text text-center" style="padding-left: 3ch;">Website ini merupakan Prototipe yang dibuat kembali sebagai aplikasi web identifikasi beras yang kini menggunakan model Vision Transformer.</p>
+                <p class="p-caption-text text-center" style="padding-left: 3ch;">Jika anda memiliki saran, atau ingin melaporkan suatu kerusakan atau Bug pada web ini, anda dapat mengirimkan feedback kepada kami.</p>
+                <div class="container mx-auto flex justify-center items-center" style="background-color: aliceblue; padding: 20px; border-radius: 10px;">
+                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfyrXM-oVCATIHGosOwkkKdgI-VBN8bn7jwm0-mhh_qPt7zIQ/viewform?embedded=true" width="1024" height="1225" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
+                </div>
+            </div>
+        </section>
+        </main>
+    <!-- Footer -->
+    <footer class="bg-white shadow dark:bg-gray-800">
+        <div class="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
+          <span class="text-sm text-gray-500 sm:text-center dark:text-gray-400">© Adam Ghafara
+        </span>
+        <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-gray-500 dark:text-gray-400 sm:mt-0">
+            <li>
+                <a id="about-footer" href="/about" class="hover:underline me-4 md:me-6">Tentang</a>
+            </li>
+            <li>
+                <a id="feedback-footer" href="/identify-feedback" class="hover:underline me-4 md:me-6">Feedback</a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+</body>
+</html>
